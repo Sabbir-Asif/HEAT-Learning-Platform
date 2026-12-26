@@ -28,23 +28,23 @@
   },
   "devDependencies": {
     "@heat/config": "workspace:*",
-    "@testcontainers/postgresql": "12.2.1",
-    "@testcontainers/redis": "12.2.1",
+    "@testcontainers/postgresql": "12.2.3",
+    "@testcontainers/redis": "12.2.3",
     "@types/node": "catalog:",
     "@types/pg": "8.23.1",
     "eslint": "catalog:",
-    "ioredis": "6.0.0",
+    "ioredis": "6.2.0",
     "prettier": "catalog:",
     "prisma": "7.10.1",
-    "testcontainers": "12.2.1",
-    "tsx": "4.23.15",
+    "testcontainers": "12.2.3",
+    "tsx": "4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
     "@prisma/client": "7.10.1",
-    "argon2": "0.45.2",
+    "argon2": "0.45.3",
     "pg": "8.23.1"
   }
 }
